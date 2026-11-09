@@ -33,11 +33,11 @@ try:
         _reject_comments_and_unicode_escapes,
         collect_table_references,
         parse_sql as _parse_sql,
-        resolve_sqlglot_dialect,
         validate_sql as _validate_sql,
     )
     from airflow.providers.common.sql.hooks.handlers import get_row_count
     from airflow.providers.common.sql.hooks.sql import DbApiHook
+    from airflow.providers.common.sql.sql_validation import resolve_sqlglot_dialect
 except ImportError as e:
     from airflow.providers.common.compat.sdk import AirflowOptionalProviderFeatureException
 

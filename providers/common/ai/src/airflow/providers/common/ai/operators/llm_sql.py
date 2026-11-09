@@ -26,9 +26,9 @@ try:
     from airflow.providers.common.ai.utils.sql_validation import (
         DATAFUSION_DIALECT_READINGS,
         DEFAULT_ALLOWED_TYPES,
-        resolve_sqlglot_dialect,
         validate_sql as _validate_sql,
     )
+    from airflow.providers.common.sql.sql_validation import resolve_sqlglot_dialect
 except ImportError as e:
     from airflow.providers.common.compat.sdk import AirflowOptionalProviderFeatureException
 
